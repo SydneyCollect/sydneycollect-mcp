@@ -1,5 +1,7 @@
 # SydneyCollect for Claude, ChatGPT and other AI apps
 
+Australia's first LLM powered debt collection platform.
+
 SydneyCollect sends letters of demand for Australian businesses that are owed money, follows up with the debtor by email and text (Collect+), and refers unpaid debts to partner law firms. We act where the debtor is in NSW, Victoria, Queensland or the ACT.
 
 This connector lets you work with your SydneyCollect account from an AI app:
