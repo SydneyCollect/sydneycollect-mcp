@@ -2,6 +2,8 @@
 
 Australia's first LLM powered debt collection platform.
 
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=sydneycollect&config=eyJ1cmwiOiAiaHR0cHM6Ly9zeWRuZXljb2xsZWN0LmNvbS9tY3AifQ%3D%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_SydneyCollect-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=sydneycollect&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//sydneycollect.com/mcp%22%7D)
+
 SydneyCollect sends letters of demand for Australian businesses that are owed money, follows up with the debtor by email and text (Collect+), and refers unpaid debts to partner law firms. We act where the debtor is in NSW, Victoria, Queensland or the ACT.
 
 This connector lets you work with your SydneyCollect account from an AI app:
@@ -20,8 +22,8 @@ It never records payments, closes debts, charges your card or changes your plan.
 
 | App | How |
 |---|---|
-| Claude | Settings, Connectors: find SydneyCollect, or add a custom connector with the address above. [Guide](https://sydneycollect.com/help/ai/claude) |
-| ChatGPT | Apps: search for SydneyCollect. [Guide](https://sydneycollect.com/help/ai/chatgpt) |
+| Claude | Settings, Connectors: find SydneyCollect, or add a custom connector with the address above. [Guide](https://sydneycollect.com/help/ai/claude) · [What it does](https://sydneycollect.com/claude) |
+| ChatGPT | Apps: search for SydneyCollect. [Guide](https://sydneycollect.com/help/ai/chatgpt) · [What it does](https://sydneycollect.com/chatgpt) |
 | Claude Code | `claude mcp add --transport http sydneycollect https://sydneycollect.com/mcp` |
 | Cursor and others | Add a remote (HTTP) connector with the address above |
 
